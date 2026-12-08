@@ -1,7 +1,3 @@
-snnanana
-amamamama
-Mmamamama
-amakakma
 #🚀 Major Project Repository.
 
 Welcome to the Major Project repository! 🎯
